@@ -734,10 +734,10 @@ export class NativeHostMainService extends Disposable implements INativeHostMain
 
 		// macOS
 		if (this.environmentMainService.isBuilt) {
-			return join(this.environmentMainService.appRoot, 'bin', 'code');
+			return join(this.environmentMainService.appRoot, 'bin', 'mix');
 		}
 
-		return join(this.environmentMainService.appRoot, 'scripts', 'code-cli.sh');
+		return join(this.environmentMainService.appRoot, 'scripts', 'mix-cli.sh');
 	}
 
 	async getOSStatistics(): Promise<IOSStatistics> {
